@@ -1,0 +1,2 @@
+# seift.store
+tablet services
